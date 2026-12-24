@@ -16,13 +16,13 @@ Did the programme group differ in glucose, BMI or share with diabetes?
 
 | Measure | Test | p-value | Size of difference |
 |---|---|---|---|
-| Glucose | t-test | 0.188 | d = -0.064 (very small) |
-| Glucose | Mann-Whitney | 0.118 | d = -0.064 (very small) |
-| BMI | t-test | 0.314 | d = -0.035 (very small) |
-| BMI | Mann-Whitney | 0.370 | d = -0.035 (very small) |
-| Diabetes | Chi-square | 0.500 | risk ratio 1.00 |
+| Glucose | t-test | 0.376 | d = -0.064 (very small) |
+| Glucose | Mann-Whitney | 0.236 | d = -0.064 (very small) |
+| BMI | t-test | 0.628 | d = -0.035 (very small) |
+| BMI | Mann-Whitney | 0.740 | d = -0.035 (very small) |
+| Diabetes | Chi-square | 1.000 | risk ratio 1.00 |
 
-No test found a difference. To spot a small effect (d = 0.2) four times in five, each group needs at least 310 people, and each group here had 384.
+No test found a difference. The p-values are two-sided. To spot a small effect (d = 0.2) four times in five with a two-sided test, each group needs about 394 people. Each group here had 384, just under. The notebook uses one-sided figures.
 
 ## What a real study would need
 
